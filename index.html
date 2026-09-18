@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>你是什么月饼</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+
+  <div id="img-overlay" class="overlay hidden">
+    <div class="panel panel-img">
+      <img id="result-img" alt="结果图">
+      <p class="img-tip">长按图片保存，发笔记晒出你是什么月饼</p>
+      <button id="img-close" class="btn btn-ghost">关闭</button>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+</div>
+<script src="./game.js"></script>
+</body>
+</html>
